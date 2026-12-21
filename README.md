@@ -14,11 +14,12 @@ The source code is private. Case study, screenshots and architecture: **[michalb
 
 ### Also
 
+- **[Przypływ Mgły (Fog Tide)](https://github.com/michalbursztyn/fog-tide)** — a real-time strategy game for the browser with 2–4 player online multiplayer: one deterministic simulation for single-player and an authoritative server, fog of war enforced on the server, ~46k lines of TypeScript and 510 tests. **[Play in the browser](https://michalbursztyn.github.io/fog-tide/)**.
 - **[Magazyn PRO](https://github.com/michalbursztyn/magazynpro)** — a multi-tenant warehouse and production management app (JavaScript, Supabase, PostgreSQL with row-level security).
 
 ### Stack
 
-TypeScript · React · Vite · PostgreSQL · Supabase · Cloudflare · Stripe · Playwright · Vitest · GitHub Actions
+TypeScript · React · Vite · PostgreSQL · Supabase · Cloudflare · Stripe · Playwright · Vitest · Phaser · Node.js · WebSocket · GitHub Actions
 
 ### Looking for
 
