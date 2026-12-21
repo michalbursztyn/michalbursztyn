@@ -1,6 +1,6 @@
 # Hi, I'm Michał Bursztyn
 
-Founder of **[Imprezograf](https://imprezograf.pl)** and Computer Engineering student at Wrocław University of Science and Technology. I build and ship real products with AI coding agents: I write the specs and the rules, review every change, insist on tests and take the product all the way to production.
+Founder of **[Imprezograf](https://imprezograf.pl)** and Computer Engineering student at Wrocław University of Science and Technology. I build real products end to end, from the database and payments to testing and deployment, and I use AI tools (Claude Code, Codex) in my work.
 
 ### Imprezograf — my main project
 
